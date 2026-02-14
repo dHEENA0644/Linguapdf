@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LinguaPDF Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>LinguaPDF Pro</h1>
+
+  <input type="file" id="pdfFile" accept=".pdf">
+
+  <select id="language">
+    <option value="en">Convert to English</option>
+    <option value="ta">Convert to Tamil</option>
+    <option value="hi">Convert to Hindi</option>
+  </select>
+
+  <div class="buttons">
+    <button onclick="translatePDF()">Translate</button>
+    <button onclick="readPDF()">Read</button>
+    <button onclick="stopReading()">Stop</button>
+  </div>
+
+  <div id="progress"></div>
+  <a id="downloadLink" target="_blank"></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
